@@ -1,0 +1,9 @@
+# /Best Tax Consultancy by Adv Ahsan Ranjha & Co/
+
+Canonical Origin: https://haseeb-demo.github.io/best-tax-consultancy-by-adv-ahsan-ranjha-co
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/best-tax-consultancy-by-adv-ahsan-ranjha-co/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/best-tax-consultancy-by-adv-ahsan-ranjha-co/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/best-tax-consultancy-by-adv-ahsan-ranjha-co/robots.txt): Crawler rules and permissions.
